@@ -1,0 +1,31 @@
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+✔ [851/865] Built DagDepth.Basic
+✔ [852/865] Built DagDepth.MonotonePath
+✔ [853/865] Built DagDepth.Cover175Core
+✔ [854/865] Built DagDepth.Swap11Over32
+✔ [855/865] Built DagDepth.Cover175Local
+✔ [856/865] Built DagDepth.HarrisBranching
+✔ [857/865] Built DagDepth.Cover175Budget
+✔ [858/865] Built DagDepth.DepthAssembly
+✔ [859/865] Built DagDepth.Cover175Restore
+✔ [860/865] Built DagDepth.Milestone
+✔ [861/865] Built DagDepth.Cover175Defects
+✔ [862/865] Built DagDepth.Cover175Over512
+✔ [863/865] Built DagDepth.Main
+✔ [864/865] Built DagDepth
+Build completed successfully.
+'DagDepth.prob_prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.harris_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.prob_mono_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.depth_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.cut11_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.avg_card_cut11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.exists_depth_reduction_11_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.cut175_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.Cover175.cut_accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.Cover175.restore_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.Cover175.regular_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.avg_card_cut175_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.avg_card_cut175' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DagDepth.exists_depth_reduction_175_512' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom and source audit passed.
